@@ -11,7 +11,7 @@ assertion을 작성할 때 JSON 혹은 XML을 그대로 사용할 수 있으며 
 # 구동
 
 1. Junit test suite : Maven, Gradle 을 이용하여 의존성을 추가한 후 junit 테스트를 작성하여 task형태로 실행 혹은 Eclipse, IntelliJ 같은 IDE에서 실행
-1. stand-alone : jar 다운로드 후 스크립트를 만들어서 실행. 이 샘플은 이 방식을 이용해 진행하겠습니다.
+1. stand-alone : jar 다운로드 후 스크립트를 만들어서 실행. 이 방식을 이용해서 설명을 진행하겠습니다.
 
 # 설치
 
