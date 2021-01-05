@@ -141,7 +141,12 @@ scenarios:    2 | passed:     2 | failed: 0
 테스트가 끝나면 결과가 html로 생성됩니다. 이 파일을 브라우저로 열어서 결과를 확인합니다.
 
 * cucumber : {압축해제 경로}/target/cucumber-html-reports/overview-features.html
+
+![](https://i.ibb.co/Bf6Dwpc/Cucumber-Reports-Features-Overview.png)
+
 * surefire : {압축해제 경로}/target/surefire-reports/karate-summary.html
 
-위의 2개 리포트는 내용은 동일하고 형식만 틀립니다. cucumber가 좀 더 보기에 좋습니다.
+![](https://i.ibb.co/cyR6F39/company.png)
+
+위의 2개 리포트는 내용은 동일하고 형식만 틀립니다
 
