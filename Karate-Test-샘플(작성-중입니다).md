@@ -10,7 +10,7 @@ assertion을 작성할 때 JSON 혹은 XML을 그대로 사용할 수 있으며 
 
 # 구동
 
-1. Junit test suite : Maven, Gradle 을 이용하여 의존성을 추가한 후 junit 테스트를 작성하여 task형태로 실행 혹은 Eclipse, IntelliJ 같은 IDE에서 실행
+1. Junit test suite : Maven, Gradle 을 이용하여 의존성을 추가한 후 junit 테스트를 작성하여 task형태로 실행 혹은 Eclipse, IntelliJ 같은 IDE의 플러그인을 이용해서 실행
 1. stand-alone : jar 다운로드 후 스크립트를 만들어서 실행. 이 방식을 이용해서 설명을 진행하겠습니다.
 
 # 설치
@@ -124,5 +124,24 @@ Scenario: 회사 crud
 * 리눅스 환경에서 실행 : `./karate ./employee.feature ./company.feature`
 * 윈도우 환경에서 실행 : `karate.bat employee.feature company.feature`
 
+## 결과 확인
 
+### 터미널에서 확인
+실행 후 터미널에서 결과를 간략히 볼 수 있습니다.
+```
+Karate version: 0.9.6
+======================================================
+elapsed:   1.23 | threads:    1 | thread time: 0.49 
+features:     2 | ignored:    0 | efficiency: 0.40
+scenarios:    2 | passed:     2 | failed: 0
+======================================================
+```
+
+### 결과 리포트를 브라우저에서 확인
+테스트가 끝나면 결과가 html로 생성됩니다. 이 파일을 브라우저로 열어서 결과를 확인합니다.
+
+* cucumber : {압축해제 경로}/target/cucumber-html-reports/overview-features.html
+* surefire : {압축해제 경로}/target/surefire-reports/karate-summary.html
+
+위의 2개 리포트는 내용은 동일하고 형식만 틀립니다. cucumber가 좀 더 보기에 좋습니다.
 
