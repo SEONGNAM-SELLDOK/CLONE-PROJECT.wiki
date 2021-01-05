@@ -16,6 +16,59 @@ assertion을 작성할 때 JSON 혹은 XML을 그대로 사용할 수 있으며 
 # 설치
 
 1. 현재 최신버전 https://dl.bintray.com/ptrthomas/karate/karate-0.9.6.zip 을 다운로드 받습니다(최신 버전을 확인하시려면 https://dl.bintray.com/ptrthomas/karate/ 여기를 방문해주셔요)
-1. 압축을 해제합니다.
+1. 압축을 해제한 후 터미널(혹은 도스창)에서 해당 경로로 이동합니다. 모든 파일들은 이 경로에 작성합니다.
 
 # 샘플
+
+## 설정 파일 작성 : karate-config.js
+
+```
+function fn() {
+	var config = {
+		"여기에 공통 환경 변수를 넣으세요":""
+		,"baseUrl": "http://localhost:9090"
+	};
+	return config;
+}
+```
+
+## 시나리오 파일 작성
+
+* employee.feature : 구직자용 시나리오 파일
+
+```
+Feature: 구직자
+
+Background:
+	* def conf = read('karate-config.js')
+	* url baseUrl
+	* def name = '구직자이름';
+	* def email = 'user@domain.com';
+	* def phoneNumber = '010-1111-2222';
+
+Scenario: 구직자 crud
+
+	# 구직자 등록
+	Given path '/employees'
+	And header Content-Type = 'application/json; charset=utf-8'
+	And request 
+	"""
+		{
+		  "name" : "#(name)"
+		  ,"email" : "#(email)"
+		  ,"phoneNumber" : "#(phoneNumber)"
+		}
+	"""		
+	When method post
+	Then status 202
+
+```
+
+
+## 실행
+
+* 리눅스 환경에서 실행 : `./karate ./employee.feature ./company.feature`
+* 윈도우 환경에서 실행 : `karate.bat employee.feature company.feature`
+
+
+
