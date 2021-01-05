@@ -16,5 +16,7 @@ assertion을 작성할 때 JSON 혹은 XML을 그대로 사용할 수 있으며 
 # 설치
 
 1. https://dl.bintray.com/ptrthomas/karate/ 에서 최신 버전을 다운로드 받습니다(현재 최신 안정화 버전은 karate-0.9.6.zip 입니다)
+1. 압축을 해제합니다.
+1. 
 
 # 샘플
