@@ -11,11 +11,12 @@ assertion을 작성할 때 JSON 혹은 XML을 그대로 사용할 수 있으며 
 # 구동
 
 1. Junit test suite : Maven, Gradle 을 이용하여 의존성을 추가한 후 junit 테스트를 작성하여 task형태로 실행 혹은 Eclipse, IntelliJ 같은 IDE의 플러그인을 이용해서 실행
-1. stand-alone : jar 다운로드 후 스크립트를 만들어서 실행. 이 방식을 이용해서 설명을 진행하겠습니다.
+1. stand-alone : jar 다운로드 후 터미널에서 실행. 이 방식을 기준으로 설명을 진행하겠습니다.
 
 # 설치
 
-1. 현재 최신버전 https://dl.bintray.com/ptrthomas/karate/karate-0.9.6.zip 을 다운로드 받습니다(최신 버전을 확인하시려면 https://dl.bintray.com/ptrthomas/karate/ 여기를 방문해주셔요)
+1. 현재 최신버전 https://dl.bintray.com/ptrthomas/karate/karate-0.9.6.zip 을 다운로드 받습니다(최신 버전을 확인하시려면 여기를 방문해주셔요 
+ https://dl.bintray.com/ptrthomas/karate )
 1. 압축을 해제한 후 터미널(혹은 도스창)에서 해당 경로로 이동합니다. 모든 파일들은 이 경로에 작성합니다.
 
 # 샘플
