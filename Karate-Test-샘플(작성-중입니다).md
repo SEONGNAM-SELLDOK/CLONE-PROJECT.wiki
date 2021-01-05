@@ -1,6 +1,6 @@
 # 소개
 
-Karate는 API 자동화 테스트, Mock Servlet, 부하 테스트, UI 테스트도 가능한 통합 프레임워크입니다. 
+Karate는 API 자동화 테스트, Mock Servlet, 부하 테스트, UI 테스트를 지원하는 통합 테스트 프레임워크입니다. 
 
 Cucumber의 BDD(Behaviour-Driven Development)문법을 이용해서 시나리오를 작성할 수 있어 비개발자도 쉽게 이용할 수 있습니다(라고 하지만 비개발자가 사용하기에 쉽지는 않습니다 -.-).
 
