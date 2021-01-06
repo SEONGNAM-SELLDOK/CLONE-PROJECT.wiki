@@ -33,11 +33,12 @@ function fn() {
 }
 ```
 
-## 시나리오 파일 작성
+## feature 파일 작성
 
-하나의 시나리오 파일에는 여러 개의 시나리오를 넣을 수 있으며 마찬가지로 시나리오에는 여러 개의 step을 넣을 수 있습니다.
+하나의 feature 파일에는 여러 개의 feature를 넣을 수 있으며 마찬가지로 feature에는 여러 개의 시나리오를 넣을 수 있습니다.
+시나리오는 순서대로 실행할 step들로 구성되어 있습니다.
 
-* employee.feature : 구직자용 시나리오 파일
+* employee.feature : 구직자용 피처 파일
 
 ```
 Feature: 구직자
@@ -66,7 +67,7 @@ Scenario: 구직자 crud
 	Then status 202
 
 ```
-* company.feature : 회사용 시나리오 파일
+* company.feature : 회사용 피처 파일
 ```
 Feature: 회사
 
@@ -124,13 +125,15 @@ Scenario: 회사 crud
 
 ## 실행
 
+터미널(혹은 도스창)에서 실행합니다.
+
 * 리눅스 환경에서 실행 : `./karate ./employee.feature ./company.feature`
 * 윈도우 환경에서 실행 : `karate.bat employee.feature company.feature`
 
 ## 결과 확인
 
 ### 터미널에서 확인
-실행 후 터미널에서 결과를 간략히 볼 수 있습니다.
+실행 후 터미널에서 결과가 간략하게 출력됩니다.
 ```
 Karate version: 0.9.6
 ======================================================
@@ -152,4 +155,3 @@ scenarios:    2 | passed:     2 | failed: 0
 ![](https://i.ibb.co/cyR6F39/company.png)
 
 위의 2개 리포트는 내용은 동일하고 형식만 틀립니다
-
