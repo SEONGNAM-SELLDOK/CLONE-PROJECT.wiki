@@ -33,10 +33,10 @@ function fn() {
 }
 ```
 
-## feature 파일 작성
+## feature 파일 작성(구직자용, 회사용)
 
-하나의 feature 파일에는 여러 개의 feature를 넣을 수 있으며 마찬가지로 feature에는 여러 개의 시나리오를 넣을 수 있습니다.
-시나리오는 순서대로 실행할 step들로 구성되어 있습니다.
+하나의 feature 파일에는 여러 개의 feature를 넣을 수 있으며 feature에는 여러 개의 시나리오를 넣을 수 있습니다.
+시나리오는 step들로 구성되어 있습니다.
 
 * employee.feature : 구직자용 피처 파일
 
