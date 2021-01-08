@@ -7,7 +7,15 @@
 # Taurus 의 특징
 
 1. python3 기반
-1. 쉬운 설정(Jmeter에 대비해서)
-1. 내부적으로는 Jmeter를 사용
+1. 쉬운 설정(Jmeter에 대비해서. 내부적으로는 Jmeter를 사용)
 1. 터미널에서 실행
 1. 온라인 기반 테스팅 플랫폼 BlazeMeter에서 공개한 오픈소스 프로젝트. 그래서 BlazeMeter와 통합이 잘 되어 있다
+
+# Taurus 의 사용
+
+## 설치
+
+### 환경
+
+1. python3
+2. Java8 이상
