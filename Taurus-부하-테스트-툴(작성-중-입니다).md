@@ -15,13 +15,13 @@
 
 제일 간편한 방법은 Docker를 이용하는 방법입니다(Docker image : https://hub.docker.com/r/blazemeter/taurus)
 
-## 설치 환경
+## 구동 환경
 
 1. python3(pip)
 2. Java8 이상
 
 윈도우 환경에서는 WSL(Windows Subsystem for Linux)로 Ubuntu를 설치하여 사용하는 것으로 가정하겠습니다.
-(윈도우에서는 'Microsoft Visual C++'이 필요한데 설치에 2GB정도 필요합니다. WSL + Ubuntu로 사용하시는게 훨씬 낫습니다)
+(윈도우에서는 'Microsoft Visual C++'이 필요한데 설치에 2GB정도 필요합니다. 그래서 WSL + Ubuntu로 사용하시는게 훨씬 낫습니다)
 
 ## 설치
 
@@ -30,3 +30,10 @@
 	  libxml2-dev libxslt-dev zlib1g-dev net-tools
 	sudo python3 -m pip install bzt
 
+## 설치 확인
+
+아래 명령을 실행하면 blazedemo.com 에 대해서 기본 설정으로 부하테스트를 진행합니다. 진행 상황은 터미널 혹은 자동으로 뜨는 브라우저에서 확인 가능합니다.
+
+	bzt http://blazedemo.com/ -report
+
+blazedemo.com 에 대한 부하는 걱정하시지 마세요. blazedemo.com 는 부하테스트용으로 blazemeter에서 만든 가짜 사이트입니다.
