@@ -10,6 +10,7 @@
 1. 쉬운 설정(Jmeter에 대비해서. 내부적으로는 Jmeter를 사용)
 1. 터미널에서 실행
 1. 온라인 기반 테스팅 플랫폼 BlazeMeter에서 공개한 오픈소스 프로젝트. 그래서 BlazeMeter와 통합이 잘 되어 있다
+(샘플 : https://a.blazemeter.com/app/?public-token=17gkEYzfIlsUWc2VS3tBMCqG0sQpHQV0vAP8tIedYzSVLFzlY2#/accounts/-1/workspaces/-1/projects/-1/sessions/r-ext-5ff8755e4aa89/summary/summary)
 
 # Taurus 의 사용
 
