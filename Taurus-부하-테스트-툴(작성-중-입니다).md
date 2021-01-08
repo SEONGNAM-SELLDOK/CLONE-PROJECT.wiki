@@ -37,3 +37,56 @@
 	bzt http://blazedemo.com/ -report
 
 blazedemo.com 에 대한 부하는 걱정하시지 마세요. 이 사이트는 부하테스트용으로 blazemeter에서 만든 가짜 사이트입니다.
+
+## CLONE-PROJECT 에서 사용
+
+### 설정 파일 샘플
+
+아리 설정파일을 복사하여 test.yml 이라는 이름으로 저장합니다.
+
+	---
+	execution:
+	- concurrency: 200
+	  #ramp-up: 1m
+	  ramp-up: 10s
+	  #hold-for: 1m30s
+	  hold-for: 10s
+	  scenario: POST_employees
+	  
+	scenarios:
+	  newHire:
+		think-time: 0.75
+		requests:
+		- http://localhost:9090/newHire
+	  POST_employees:
+		timeout: 5s
+		retrieve-resources: false
+		store-cache: true
+		store-cookie: false
+		default-address: http://localhost:9090
+		headers:
+		  User-Agent: 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36'
+		  Accept-Language: 'ru-RU,ru;q=0.8,en-US;q=0.6,en;q=0.4'
+		  Accept-Encoding: 'gzip, deflate, sdch'
+		requests:
+		  - url: '/'
+		  - url: '/newHire'
+		  - url: '/employees'
+			method: POST
+			headers:
+			  Content-Type: application/json        
+			body:
+			  name: 'userName'
+			  email: '1@2.com'
+			  phoneNumber: '010-1234-5678'
+
+설정 내용은 다음과 같습니다.
+
+1. 동시 사용자(execution.concurrency) : 200
+1. ramp-up ... 작성 중
+
+터미널에서 다음 명령을 실행합니다.
+
+	bzt test.yml -report
+
+자동으로 보고서 웹화면이 뜨고 동일한 내용을 터미널에서도 볼 수 있습니다.
