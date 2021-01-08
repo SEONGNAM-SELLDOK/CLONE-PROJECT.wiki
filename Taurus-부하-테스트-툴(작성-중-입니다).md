@@ -36,4 +36,4 @@
 
 	bzt http://blazedemo.com/ -report
 
-blazedemo.com 에 대한 부하는 걱정하시지 마세요. blazedemo.com 는 부하테스트용으로 blazemeter에서 만든 가짜 사이트입니다.
+blazedemo.com 에 대한 부하는 걱정하시지 마세요. 이 사이트는 부하테스트용으로 blazemeter에서 만든 가짜 사이트입니다.
