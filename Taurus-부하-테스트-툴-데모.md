@@ -6,8 +6,7 @@
 
 # Taurus 의 특징
 
-1. 온라인 기반 테스팅 플랫폼 BlazeMeter에서 공개한 오픈소스 프로젝트. 그래서 BlazeMeter와 통합이 되어 있음
-(샘플 : https://a.blazemeter.com/app/?public-token=17gkEYzfIlsUWc2VS3tBMCqG0sQpHQV0vAP8tIedYzSVLFzlY2#/accounts/-1/workspaces/-1/projects/-1/sessions/r-ext-5ff8755e4aa89/summary/summary). 하지만 독립적으로도 사용가능
+1. 온라인 기반 테스팅 플랫폼 BlazeMeter에서 공개한 오픈소스 프로젝트. 그래서 BlazeMeter와 통합이 되어 있음. 하지만 독립적으로도 사용가능
 1. python3 기반 터미널 cli
 1. 쉬운 설정(Jmeter에 비해)
 1. 다양한 테스트 툴 연동 지원(기본 Executor로 Jmeter를 사용). 지원 Executor목록 👉 https://gettaurus.org/docs/ExecutionSettings/#Executor-Types
@@ -120,7 +119,7 @@
 
 ![](https://i.ibb.co/Fq9QzhJ/Execution.png)
 
-(**_이 화면은 7일 후 자동 삭제 됩니다. 유지하시려면 회원가입을 하셔야 합니다._**)
+(**_이 화면은 7일 후 자동 삭제 됩니다. 유지하시려면 BlazeMeter에 회원가입을 하셔야 합니다._**)
 
 테스트 중 터미널 화면
 
