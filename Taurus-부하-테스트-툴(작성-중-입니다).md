@@ -24,7 +24,7 @@
 2. Java8 이상
 
 윈도우 환경에서는 WSL(Windows Subsystem for Linux)로 Ubuntu를 설치하여 사용하는 것으로 가정하겠습니다.
-(윈도우에서 파이썬 설치 후 사용하려면 'Microsoft Visual C++'이 필요한데 설치에 2GB 정도 추가 공간이 필요합니다. 그래서 WSL + Ubuntu로 사용하시는 것을 추천드니다)
+(윈도우에서 파이썬 설치 후 사용하려면 'Microsoft Visual C++'이 필요한데 설치에 2GB 정도 추가 공간이 필요합니다. 그래서 WSL + Ubuntu로 사용하시는 것을 추천드립니다)
 
 ## 설치
 
