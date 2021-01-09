@@ -47,7 +47,7 @@
 
 ### 설정 파일 샘플
 
-아리 설정파일을 복사하여 test.yml 이라는 이름으로 저장합니다.
+아래 설정파일을 복사하여 test.yml 이라는 이름으로 저장합니다.
 (설정 파일은 JSON 포맷도 지원합니다 👉 https://gettaurus.org/docs/ConfigSyntax/#YAML-JSON-Format-for-Config-Files)
 
 	---
@@ -117,4 +117,16 @@
 
 	bzt test.yml -report
 
-자동으로 보고서 웹화면이 뜨고 동일한 내용을 터미널에서도 볼 수 있습니다.
+자동으로 보고서 웹화면이 뜹니다
+
+![](https://i.ibb.co/Fq9QzhJ/Execution.png)
+
+테스트 중 터미널 화면
+
+<img src="https://i.ibb.co/Z1PgnD6/Screenshot-from-2021-01-09-14-45-10.png">
+
+완료 후  터미널 화면
+
+![](https://i.ibb.co/Rcz659m/Screenshot-from-2021-01-09-14-45-58.png)
+
+
