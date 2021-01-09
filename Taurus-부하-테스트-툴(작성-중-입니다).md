@@ -7,7 +7,7 @@
 # Taurus 의 특징
 
 1. python3 기반
-1. 쉬운 설정(Jmeter에 비해서. 내부적으로는 Jmeter를 사용)
+1. 쉬운 설정(Jmeter에 비해서, 내부적으로는 Jmeter를 사용)
 1. 터미널에서 실행
 1. 온라인 기반 테스팅 플랫폼 BlazeMeter에서 공개한 오픈소스 프로젝트. 그래서 BlazeMeter와 통합이 잘 되어 있다
 (샘플 : https://a.blazemeter.com/app/?public-token=17gkEYzfIlsUWc2VS3tBMCqG0sQpHQV0vAP8tIedYzSVLFzlY2#/accounts/-1/workspaces/-1/projects/-1/sessions/r-ext-5ff8755e4aa89/summary/summary)
@@ -22,7 +22,7 @@
 2. Java8 이상
 
 윈도우 환경에서는 WSL(Windows Subsystem for Linux)로 Ubuntu를 설치하여 사용하는 것으로 가정하겠습니다.
-(윈도우에서는 'Microsoft Visual C++'이 필요한데 설치에 2GB정도 공간이 필요합니다. 그래서 WSL + Ubuntu로 사용하시는게 훨씬 낫습니다)
+(윈도우에서는 'Microsoft Visual C++'이 필요한데 설치에 2GB정도 공간이 필요합니다. 그래서 WSL + Ubuntu로 사용하시는 것을 추천드니다)
 
 ## 설치
 
@@ -44,6 +44,7 @@
 ### 설정 파일 샘플
 
 아리 설정파일을 복사하여 test.yml 이라는 이름으로 저장합니다.
+(설정 파일은 JSON 포맷도 지원합니다)
 
 	---
 	execution:
