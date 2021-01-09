@@ -18,11 +18,11 @@
 
 ## 구동 환경
 
-1. python3(pip)
+1. python3(그리고 pip)
 2. Java8 이상
 
 윈도우 환경에서는 WSL(Windows Subsystem for Linux)로 Ubuntu를 설치하여 사용하는 것으로 가정하겠습니다.
-(윈도우에서는 'Microsoft Visual C++'이 필요한데 설치에 2GB정도 필요합니다. 그래서 WSL + Ubuntu로 사용하시는게 훨씬 낫습니다)
+(윈도우에서는 'Microsoft Visual C++'이 필요한데 설치에 2GB정도 공간이 필요합니다. 그래서 WSL + Ubuntu로 사용하시는게 훨씬 낫습니다)
 
 ## 설치
 
@@ -37,7 +37,7 @@
 
 	bzt http://blazedemo.com/ -report
 
-blazedemo.com 에 대한 부하는 걱정하시지 마세요. 이 사이트는 부하테스트용으로 blazemeter에서 만든 가짜 사이트입니다.
+(blazedemo.com 에 대한 부하는 걱정하시지 마세요. 이 사이트는 부하테스트용으로 blazemeter에서 만든 가짜 사이트입니다)
 
 ## CLONE-PROJECT 에서 사용
 
@@ -55,10 +55,12 @@ blazedemo.com 에 대한 부하는 걱정하시지 마세요. 이 사이트는 �
 	  scenario: POST_employees
 	  
 	scenarios:
-	  newHire:
+	  view:
 		think-time: 0.75
+		default-address: http://localhost:9090
 		requests:
-		- http://localhost:9090/newHire
+		- '/'
+		- '/employees/view/1'
 	  POST_employees:
 		timeout: 5s
 		retrieve-resources: false
