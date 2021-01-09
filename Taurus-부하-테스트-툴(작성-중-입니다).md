@@ -30,8 +30,8 @@
 
 아래 명령들로 파이썬과 필요 dependency 그리고 taurus를 설치합니다.
 
-	sudo apt-get update
-	sudo apt-get install python3 default-jre-headless python3-tk python3-pip python3-dev \
+	sudo apt update
+	sudo apt install python3 default-jre-headless python3-tk python3-pip python3-dev \
 	  libxml2-dev libxslt-dev zlib1g-dev net-tools
 	sudo python3 -m pip install bzt
 
