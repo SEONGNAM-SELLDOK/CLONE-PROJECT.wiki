@@ -6,25 +6,29 @@
 
 # Taurus 의 특징
 
-1. python3 기반
-1. 쉬운 설정(Jmeter에 비해서, 내부적으로는 Jmeter를 사용)
-1. 터미널에서 실행
-1. 온라인 기반 테스팅 플랫폼 BlazeMeter에서 공개한 오픈소스 프로젝트. 그래서 BlazeMeter와 통합이 잘 되어 있다
-(샘플 : https://a.blazemeter.com/app/?public-token=17gkEYzfIlsUWc2VS3tBMCqG0sQpHQV0vAP8tIedYzSVLFzlY2#/accounts/-1/workspaces/-1/projects/-1/sessions/r-ext-5ff8755e4aa89/summary/summary)
+1. 온라인 기반 테스팅 플랫폼 BlazeMeter에서 공개한 오픈소스 프로젝트. 그래서 BlazeMeter와 통합이 되어 있음
+(샘플 : https://a.blazemeter.com/app/?public-token=17gkEYzfIlsUWc2VS3tBMCqG0sQpHQV0vAP8tIedYzSVLFzlY2#/accounts/-1/workspaces/-1/projects/-1/sessions/r-ext-5ff8755e4aa89/summary/summary). 하지만 독립적으로도 사용가능
+1. python3 기반 터미널 cli
+1. 쉬운 설정(Jmeter에 비해)
+1. 다양한 테스트 툴 연동 지원(기본 Executor로 Jmeter를 사용). 지원 Executor목록 👉 https://gettaurus.org/docs/ExecutionSettings/#Executor-Types
 
-# Taurus 의 사용
+# Taurus 사용
 
-제일 간편한 방법은 Docker를 이용하는 방법입니다(Docker image : https://hub.docker.com/r/blazemeter/taurus)
+제일 간편한 방법은 Docker를 이용하는 것입니다(Docker image : https://hub.docker.com/r/blazemeter/taurus).
+
+혹은 아래를 참고하여 설치를 진행해주세요
 
 ## 구동 환경
 
-1. python3(그리고 pip)
+1. python3(추가로 pip 필요)
 2. Java8 이상
 
 윈도우 환경에서는 WSL(Windows Subsystem for Linux)로 Ubuntu를 설치하여 사용하는 것으로 가정하겠습니다.
-(윈도우에서는 'Microsoft Visual C++'이 필요한데 설치에 2GB정도 공간이 필요합니다. 그래서 WSL + Ubuntu로 사용하시는 것을 추천드니다)
+(윈도우에서 파이썬 설치 후 사용하려면 'Microsoft Visual C++'이 필요한데 설치에 2GB 정도 추가 공간이 필요합니다. 그래서 WSL + Ubuntu로 사용하시는 것을 추천드니다)
 
 ## 설치
+
+아래 명령들로 파이썬과 필요 dependency 그리고 taurus를 설치합니다.
 
 	sudo apt-get update
 	sudo apt-get install python3 default-jre-headless python3-tk python3-pip python3-dev \
@@ -33,62 +37,80 @@
 
 ## 설치 확인
 
-아래 명령을 실행하면 blazedemo.com 에 대해서 기본 설정으로 부하테스트를 진행합니다. 진행 상황은 터미널 혹은 자동으로 뜨는 브라우저에서 확인 가능합니다.
+아래 명령을 실행하여 blazedemo.com 에 대해서 부하테스트를 진행합니다. 진행 상황은 터미널 혹은 자동으로 뜨는 브라우저에서 확인 가능합니다. 아무 옵션 없이 실행하게 되면 기본 설정 값들로 테스트를 진행합니다.
 
 	bzt http://blazedemo.com/ -report
 
-(blazedemo.com 에 대한 부하는 걱정하시지 마세요. 이 사이트는 부하테스트용으로 blazemeter에서 만든 가짜 사이트입니다)
+(blazedemo.com 은 부하테스트용으로 blazemeter에서 만든 사이트입니다. 맘껏 테스트 해보셔도 됩니다)
 
 ## CLONE-PROJECT 에서 사용
 
 ### 설정 파일 샘플
 
 아리 설정파일을 복사하여 test.yml 이라는 이름으로 저장합니다.
-(설정 파일은 JSON 포맷도 지원합니다)
+(설정 파일은 JSON 포맷도 지원합니다 👉 https://gettaurus.org/docs/ConfigSyntax/#YAML-JSON-Format-for-Config-Files)
 
 	---
 	execution:
-	- concurrency: 200
+	# 시나리오별로 프로파일을 다르게 설정할 수 있습니다.
+	- scenario: webViewTests
+	  # 동시 사용자 수
+	  concurrency: 50
+	  #ramp-up: 1m
+	  #동시 사용자 수 수치까지 증가하는데 소요될 시간
+	  ramp-up: 10s
+	  #hold-for: 1m30s
+	  # 동시 사용자 수 유지 시간
+	  hold-for: 10s  
+	- scenario: apiTests
+	  concurrency: 50
+	  #동시 사용자 수 수치까지 증가하는데 소요될 시간
 	  #ramp-up: 1m
 	  ramp-up: 10s
 	  #hold-for: 1m30s
+	  # 동시 사용자 수 유지 시간
 	  hold-for: 10s
-	  scenario: POST_employees
-	  
+	
 	scenarios:
-	  view:
-		think-time: 0.75
-		default-address: http://localhost:9090
-		requests:
-		- '/'
-		- '/employees/view/1'
-	  POST_employees:
-		timeout: 5s
-		retrieve-resources: false
-		store-cache: true
-		store-cookie: false
-		default-address: http://localhost:9090
-		headers:
-		  User-Agent: 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36'
-		  Accept-Language: 'ru-RU,ru;q=0.8,en-US;q=0.6,en;q=0.4'
-		  Accept-Encoding: 'gzip, deflate, sdch'
-		requests:
-		  - url: '/'
-		  - url: '/newHire'
-		  - url: '/employees'
-			method: POST
-			headers:
-			  Content-Type: application/json        
-			body:
-			  name: 'userName'
-			  email: '1@2.com'
-			  phoneNumber: '010-1234-5678'
-
-설정 내용은 다음과 같습니다.
-
-1. 동시 사용자(execution.concurrency) : 200
-1. ramp-up ... 작성 중
-
+	  # 화면 테스트 시나리오
+	  webViewTests:
+	    #요청 사이의 시간간격
+	    think-time: 0.75
+	    #브라우저 캐시 흉내내기. 기본값은 true
+	    store-cache: true
+	    #브라우저 쿠키 저장기능 흉내내기 . 기본값은 true
+	    store-cookie: true
+	    default-address: http://localhost:9090
+	    #화면에 삽입된 리소스를 모두 로드 할 것인지 여부. true로 했을 때는 외부 리소스의 로딩시간에 영향을 받습니다.
+	    retrieve-resources: true
+	    requests:
+	      - url: '/'
+	      - url: '/board/list'
+	      - url: '/event/search'
+	  # api 테스트 시나리오
+	  apiTests:
+	    timeout: 5s
+	    default-address: http://localhost:9090
+	    #해당 시나리오 전체에 적용될 헤더
+	    headers:
+	      User-Agent: 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36'
+	      Accept-Encoding: 'gzip, deflate, sdch'
+	    requests:
+	       # 신규 구인 목록
+	      - url: '/newHire'
+	       # 탐색
+	      - url: '/board/boards'
+	       # 신규 사용자 등록
+	      - url: '/employees'
+	        method: POST
+	        #해당 리퀘스트에 적용될 헤더
+	        headers:
+	          Content-Type: application/json
+	        body:
+	          name: 'userName'
+	          email: '1@2.com'
+	          phoneNumber: '010-1234-5678'
+	
 터미널에서 다음 명령을 실행합니다.
 
 	bzt test.yml -report
