@@ -11,3 +11,4 @@
 
 ### Non-blocking
 - 함수를 호출 할때 Blocking과 다르게 함수에 결과가 오기전에 다음줄을 실행하는 상태
+![](https://musma.github.io/assets/song/2019-04-17/figure3.gif)
