@@ -1,1 +1,2 @@
 ## GET company/{id}
+![](https://postfiles.pstatic.net/MjAyMTAyMDFfMjc4/MDAxNjEyMTgyNDk4MjQx.5Y_3Jx7SsFRkUDle8iMtehUieksUl-8H0rchILOUa3og.vj9MzfWUKZ2RidcTawtj9xVmoVY-uUXGj9Fn6-rWhA8g.JPEG.ggs0707/mvc300.jpg?type=w773)
