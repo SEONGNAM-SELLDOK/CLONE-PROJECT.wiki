@@ -15,3 +15,4 @@
 ![](https://musma.github.io/assets/song/2019-04-17/figure3.gif)
 
 ## 참고
+https://musma.github.io/2019/04/17/blocking-and-synchronous.html
