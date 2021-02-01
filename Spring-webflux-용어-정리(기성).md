@@ -16,3 +16,4 @@
 
 ## 참고
 https://musma.github.io/2019/04/17/blocking-and-synchronous.html
+https://victorydntmd.tistory.com/8
