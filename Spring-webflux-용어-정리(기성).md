@@ -1,4 +1,4 @@
-https://musma.github.io/assets/song/2019-04-17/figure1.gif
+![](https://musma.github.io/assets/song/2019-04-17/figure1.gif)
 
 ### 동기
 - 함수를 호출한 곳에서 응답을 받는것, 동시에 일어나는 것
