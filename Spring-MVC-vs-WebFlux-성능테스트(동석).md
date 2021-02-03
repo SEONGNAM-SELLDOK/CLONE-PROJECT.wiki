@@ -1,4 +1,4 @@
-일단 레포지토리부터 공유할께요.
+일단 테스트용 개인 레포지토리부터 공유할께요.
 여기에서 받으시면 됩니다.
 https://github.com/bluedskim/r2dbcVsMybatis
 
