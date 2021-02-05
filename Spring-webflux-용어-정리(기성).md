@@ -19,6 +19,8 @@
 - Non-Blocking은 Blocking과 반대되는 개념이다. 직접 제어할 수 없는 대상의 작업 처리 여부와 상관이 없다. 예를 들어 호출하는 함수가 IO를 요청한 후 IO처리 완료 여부와 상관없이 바로 자신의 작업을 할 수 있다.
 ![](https://musma.github.io/assets/song/2019-04-17/figure3.gif)
 
+### ## AIO(Asynchronous IO)
+
 ## 참고
 https://musma.github.io/2019/04/17/blocking-and-synchronous.html
 https://victorydntmd.tistory.com/8
