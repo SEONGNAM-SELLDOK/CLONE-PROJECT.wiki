@@ -1,5 +1,5 @@
 ## GET /company/{id}
-**JMeter 성능테스트 결과**
+**JMeter로 성능테스트을 진행한 결과**
 
 평균 746
 
